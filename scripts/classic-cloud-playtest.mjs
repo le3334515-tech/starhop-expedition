@@ -58,7 +58,7 @@ async function inspectTouch(page, rotated) {
       const { x, y, width, height } = button.getBoundingClientRect();
       const center = document.elementFromPoint(x + width / 2, y + height / 2);
       return { name: button.dataset.touch, x, y, width, height,
-        hit: center?.closest('[data-touch]') === button,
+        hit: center?.closest('[data-touch]') === button, top: center?.closest('button')?.outerHTML.slice(0, 130),
         inside: x >= -1 && y >= -1 && x + width <= innerWidth + 1 && y + height <= innerHeight + 1,
       };
     });

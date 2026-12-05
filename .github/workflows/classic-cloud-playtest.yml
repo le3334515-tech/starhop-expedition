@@ -1,7 +1,7 @@
 name: Classic cloud-browser playtest
 on:
   push:
-    branches: ['qa/classic-5.2.18']
+    branches: ['qa/classic-5.2.18-final']
 permissions:
   contents: read
 jobs:
