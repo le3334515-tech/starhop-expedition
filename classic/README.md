@@ -1,8 +1,14 @@
-# 星跃远征 v5.2.18 · 玄阙同征
+# 星跃远征 v5.2.19 · 玄阙同征
 
 基于用户提供的《星跃远征 v4.1》制作的像素武侠动作游戏，包含八境单人远征、双人在线竞速和十二境合作远征。
 
-[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.18) · [下载离线版 v5.2.18](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.18.zip) · [下载源码 v5.2.18](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.18.zip)
+[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.19) · [下载离线版 v5.2.19](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.19.zip) · [下载源码 v5.2.19](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.19.zip)
+
+## v5.2.19 东方幻想配乐
+
+- 雾竹、水庭、旧街和机坊随场景选用不同编曲。吹管奏出共同主题，筝拨弦和鼓点随场景变化。
+- 余烬守卫与玄阙镇星王的各阶段有对应战曲。换曲时交叠淡入淡出，首领变身响点对齐动画，重击和精准闪避时配乐稍降。
+- 开局和触屏恢复经典界面的字样与图标。手机保留放大的跳跃、攻击键和重新排开的辅助键。
 
 ## v5.2.18 跳跃手感与触屏上手
 
