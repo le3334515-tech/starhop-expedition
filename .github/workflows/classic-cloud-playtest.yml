@@ -1,0 +1,32 @@
+name: Classic cloud-browser playtest
+on:
+  push:
+    branches: ['qa/classic-5.2.19']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Play the release on desktop and touch viewports
+        run: |
+          npm start > /tmp/starhop-serve.log 2>&1 &
+          curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:4173/classic/index.html > /dev/null
+          mkdir -p /tmp/starhop-classic evidence
+          unzip -q classic/offline-v5.2.19.zip -d /tmp/starhop-classic
+          node scripts/classic-cloud-playtest.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: classic-browser-evidence
+          path: evidence/*.png
+          if-no-files-found: ignore
