@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
 import { chromium, webkit, expect } from '@playwright/test';
 
-const classic = 'http://127.0.0.1:4173/classic/index.html';
+const classic = 'https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.18&build=ae63b71';
 const hint = '#first-run-hint';
 const touch = action => `[data-touch="${action}"]`;
 const results = [];
