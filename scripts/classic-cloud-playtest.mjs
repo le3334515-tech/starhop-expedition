@@ -180,6 +180,9 @@ await Promise.all([
     });
     await start(page, { tap: true });
     await inspectTouch(page, false);
+    const panels = await page.locator('.hero-hud, .resonance-hud').evaluateAll(elements =>
+      elements.map(element => element.getBoundingClientRect().toJSON()));
+    assert(panels[0].right + 4 <= panels[1].left, JSON.stringify(panels));
     await screenshot(page, 'compact-saved-layout');
   }),
   scenario(safari, 'webkit-phone', phone(390, 844), async page => {
