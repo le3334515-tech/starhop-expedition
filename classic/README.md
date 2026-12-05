@@ -1,8 +1,14 @@
-# 星跃远征 v5.2.17 · 玄阙同征
+# 星跃远征 v5.2.18 · 玄阙同征
 
 基于用户提供的《星跃远征 v4.1》制作的像素武侠动作游戏，包含八境单人远征、双人在线竞速和十二境合作远征。
 
-[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.17) · [下载离线版 v5.2.17](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.17.zip) · [下载源码 v5.2.17](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.17.zip)
+[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.17) · [下载离线版 v5.2.18](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.18.zip) · [下载源码 v5.2.18](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.18.zip)
+
+## v5.2.18 跳跃手感与触屏上手
+
+- 空中普通命中的停顿最多为一个物理子步，仍有命中音效、刀光和震动。地面攻击、重击和精准格挡沿用原有停顿节奏。
+- 单人视角在两次物理更新之间补画角色与镜头位置，减少高刷屏跑跳时的阶梯感。碰撞与通关计时仍使用固定步长。
+- 手机放大并标明「攻」「跳」，辅助键排在上方，左手摇杆标出方向。开局可展开完整操作表，首次单人远征会在第一境随动作给出提示。
 
 ## v5.2.17 弱网移动
 
