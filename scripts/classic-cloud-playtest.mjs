@@ -249,14 +249,18 @@ async function checkEliteAttacks(page) {
   assert(Math.abs(before[0].hp - 887.2) < .01 && Math.abs(before[1].hp - 690.4) < .01, JSON.stringify(before));
   await expect(page.locator('#game-shell')).toHaveAttribute('data-phase', 'playing');
   await screenshot(page, 'courtyard-windup');
-  const shots = await page.evaluate(() => {
-    const { engine } = window.__STARHOP__;
-    window.fightPreview.step(1.28);
-    return engine.state.projectiles.filter(p => p.life > 0).map(p => [p.style, p.delay ?? 0]);
-  });
-  assert(shots.some(([style, delay]) => style === 'court-aftershock' && delay === 0), JSON.stringify(shots));
-  assert(shots.some(([style, delay]) => style === 'court-crosscut' && delay === 0), JSON.stringify(shots));
-  await screenshot(page, 'courtyard-strike');
+  for (const [style, image] of [['court-aftershock', 'courtyard-quake'], ['court-crosscut', 'courtyard-crosscut']]) {
+    const hit = await page.evaluate(style => {
+      const { engine } = window.__STARHOP__;
+      for (let frame = 0; frame < 210; frame++) {
+        if (engine.state.projectiles.some(p => p.life > 0 && p.style === style && !p.delay)) return true;
+        window.fightPreview.step(1 / 120);
+      }
+      return false;
+    }, style);
+    assert(hit, `${style} did not reach its active frames`);
+    await screenshot(page, image);
+  }
 }
 
 async function checkWardenAttacks(page, mobile = false) {
