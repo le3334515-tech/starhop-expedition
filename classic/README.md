@@ -1,8 +1,13 @@
-# 星跃远征 v5.2.20 · 玄阙同征
+# 星跃远征 v5.2.21 · 玄阙同征
 
 基于用户提供的《星跃远征 v4.1》制作的像素武侠动作游戏，包含八境单人远征、双人在线竞速和十二境合作远征。
 
-[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.20) · [下载离线版 v5.2.20](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.20.zip) · [下载源码 v5.2.20](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.20.zip)
+[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.21) · [下载离线版 v5.2.21](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.21.zip) · [下载源码 v5.2.21](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.21.zip)
+
+## v5.2.21 关卡与首领配乐
+
+- 雾竹山门、琉璃水庭、丹炉机坊和合作终章行进曲加入低音脉冲、错拍鼓点和更短的旋律句，保留各关的原有音色。
+- 余烬守卫的三个战斗阶段分别为 156、172、184 BPM，玄阙镇星王分别为 160、176、192 BPM。六首循环采用合成失真低音与工业鼓组。
 
 ## v5.2.20 经典键位与首领配乐
 
