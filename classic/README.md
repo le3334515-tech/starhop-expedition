@@ -1,8 +1,14 @@
-# 星跃远征 v5.2.21 · 玄阙同征
+# 星跃远征 v5.2.22 · 玄阙同征
 
 基于用户提供的《星跃远征 v4.1》制作的像素武侠动作游戏，包含八境单人远征、双人在线竞速和十二境合作远征。
 
-[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.21) · [下载离线版 v5.2.21](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.21.zip) · [下载源码 v5.2.21](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.21.zip)
+[在线开始远征](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.22) · [下载离线版 v5.2.22](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.22.zip) · [下载源码 v5.2.22](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.22.zip)
+
+## v5.2.22 合作终章与普通关卡配乐
+
+- 第十一关玄阙校场的玄甲重卫和赤刃刑武生命为 v5.2.21 同人数的 2 倍。重卫追加铜金余震，刑武追加朱砂错位连斩。
+- 第十二关玄阙镇星王的两条血量各提高 65%，按开局人数继续缩放。三个阶段加入扇形剑气与分两批落下的王印。人数越多，剑气和落印越密，仍有预警和安全空隙。
+- 从 v5.2.17 原样恢复《雾关行》《炉桥行》和《校场点兵》，沿用该版的关卡选曲。
 
 ## v5.2.21 关卡与首领配乐
 
