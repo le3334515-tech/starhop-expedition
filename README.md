@@ -1,8 +1,14 @@
-# 星跃远征 · 十座王庭 v11
+# 星跃远征 · STARHOP
+
+## 经典版 v5.2.22 · 玄阙同征
+
+像素横版动作肉鸽，包含八境单人远征、双人在线竞速和十二境合作远征。合作模式最多支持四人。
+
+[在线游玩](https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.22) · [下载离线版](https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.22.zip) · [下载源码](https://le3334515-tech.github.io/starhop-expedition/classic/source-v5.2.22.zip) · [版本说明](classic/README.md)
+
+## 十座王庭 v11 · 五十关远征
 
 本地可玩的原创哥特像素动作远征。新版已接入 10 大关 × 5 小关，共 50 关，关底有 10 位不同 Boss。每 10 小关更换一次地貌，延续余烬行者、多帧战斗、精英、支路与铭刻系统。公开游玩：[直接开始远征](https://le3334515-tech.github.io/starhop-expedition/?v=11.0.1)。无需安装或登录，电脑和手机均可打开。
-
-## v11 五十关远征
 
 打开 `http://localhost:4173` 后点击「开启50关远征」。每关清理主路敌人开启星门；第 5、10……50 小关为 Boss 战，击败后走入星门继续。章节间补满生命。每关入口自动存档，重开页面或死亡后点击「继续远征」回到本关入口；存档保留当时的武器、铭刻、等级与资源，不保存战斗中的瞬间。
 
