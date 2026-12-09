@@ -1,6 +1,6 @@
 {
   "version": "starhop-v3",
-  "updatedAt": "2026-12-06T09:27:19.661Z",
+  "updatedAt": "2026-12-09T07:55:32.173Z",
   "records": [
     {
       "version": "starhop-v3",
@@ -169,6 +169,41 @@
           "stride",
           "frost",
           "thirdStar"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
+      "runId": "run_1hbecrm_n9kjpw",
+      "playerId": "player_047d602dd602419c828a5681df5899c1",
+      "name": "星际旅人",
+      "createdAt": "2026-12-09T07:22:36.388Z",
+      "result": {
+        "seed": 360521564,
+        "modifier": "standard",
+        "weapon": "blade",
+        "character": "traveller",
+        "won": true,
+        "time": 126.1,
+        "score": 28291,
+        "coins": 308,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 11,
+        "overdriveCount": 5,
+        "upgrades": [
+          "jadeParry",
+          "breeze",
+          "multishot",
+          "multishot",
+          "edge",
+          "tempo",
+          "landingSeal"
         ],
         "synergies": [
           "blazing"
@@ -447,6 +482,41 @@
           "edge",
           "breeze",
           "tempo"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
+      "runId": "run_1hbecrm_n9kjpw",
+      "playerId": "player_047d602dd602419c828a5681df5899c1",
+      "name": "星际旅人",
+      "createdAt": "2026-12-09T07:22:36.388Z",
+      "result": {
+        "seed": 360521564,
+        "modifier": "standard",
+        "weapon": "blade",
+        "character": "traveller",
+        "won": true,
+        "time": 126.1,
+        "score": 28291,
+        "coins": 308,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 11,
+        "overdriveCount": 5,
+        "upgrades": [
+          "jadeParry",
+          "breeze",
+          "multishot",
+          "multishot",
+          "edge",
+          "tempo",
+          "landingSeal"
         ],
         "synergies": [
           "blazing"
