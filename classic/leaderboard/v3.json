@@ -1,6 +1,6 @@
 {
   "version": "starhop-v3",
-  "updatedAt": "2026-12-09T07:55:32.173Z",
+  "updatedAt": "2026-12-11T07:48:13.557Z",
   "records": [
     {
       "version": "starhop-v3",
@@ -177,6 +177,41 @@
     },
     {
       "version": "starhop-v3",
+      "runId": "run_yhbyh2_1dpdglk",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T03:10:22.220Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "spear",
+        "character": "spear",
+        "won": true,
+        "time": 107.2,
+        "score": 27342,
+        "coins": 264,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 18,
+        "overdriveCount": 8,
+        "upgrades": [
+          "edge",
+          "tempo",
+          "landingSeal",
+          "breeze",
+          "thirdStar",
+          "shield",
+          "stride"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
       "runId": "run_1hbecrm_n9kjpw",
       "playerId": "player_047d602dd602419c828a5681df5899c1",
       "name": "星际旅人",
@@ -315,41 +350,6 @@
     },
     {
       "version": "starhop-v3",
-      "runId": "run_12420ka_1dq3j2g",
-      "playerId": "player_5c2ead91284a4c72981101f6a76884a5",
-      "name": "星际旅人",
-      "createdAt": "2026-11-18T00:42:23.702Z",
-      "result": {
-        "seed": 3395240517,
-        "modifier": "standard",
-        "weapon": "blade",
-        "won": true,
-        "time": 236.43,
-        "score": 69484,
-        "coins": 1991,
-        "kills": 35,
-        "level": 8,
-        "deaths": 0,
-        "roomsCleared": 8,
-        "maxCombo": 4,
-        "overdriveCount": 2,
-        "upgrades": [
-          "magnet",
-          "fortune",
-          "fortune",
-          "blood",
-          "multishot",
-          "vigor",
-          "edge"
-        ],
-        "synergies": [
-          "fireflies",
-          "guardian"
-        ]
-      }
-    },
-    {
-      "version": "starhop-v3",
       "runId": "run_rqephd_4r0k1p",
       "playerId": "player_e924c7d4bfa749a5a059530b0fe523de",
       "name": "何嘉源",
@@ -482,6 +482,41 @@
           "edge",
           "breeze",
           "tempo"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
+      "runId": "run_4xv9v7_1r046ot",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T02:55:10.040Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "blade",
+        "character": "traveller",
+        "won": true,
+        "time": 122.48,
+        "score": 27995,
+        "coins": 303,
+        "kills": 35,
+        "level": 8,
+        "deaths": 1,
+        "roomsCleared": 8,
+        "maxCombo": 19,
+        "overdriveCount": 9,
+        "upgrades": [
+          "shield",
+          "breeze",
+          "frost",
+          "afterimage",
+          "tempo",
+          "tempo",
+          "edge"
         ],
         "synergies": [
           "blazing"
@@ -769,6 +804,41 @@
     },
     {
       "version": "starhop-v3",
+      "runId": "run_1ly65u4_aur3ug",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T02:51:22.222Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "blade",
+        "character": "blade",
+        "won": true,
+        "time": 126.05,
+        "score": 28267,
+        "coins": 307,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 7,
+        "overdriveCount": 7,
+        "upgrades": [
+          "afterimage",
+          "landingSeal",
+          "tempo",
+          "edge",
+          "frost",
+          "breeze",
+          "frost"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
       "runId": "run_13h5nhp_gpmul9",
       "playerId": "player_e924c7d4bfa749a5a059530b0fe523de",
       "name": "何嘉源",
@@ -800,6 +870,39 @@
         "synergies": [
           "blazing"
         ]
+      }
+    },
+    {
+      "version": "starhop-v3",
+      "runId": "run_3kaz45_1bk8y4x",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T02:47:51.043Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "ember",
+        "character": "staff",
+        "won": true,
+        "time": 153.03,
+        "score": 26751,
+        "coins": 255,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 4,
+        "overdriveCount": 5,
+        "upgrades": [
+          "vigor",
+          "breeze",
+          "multishot",
+          "stride",
+          "landingSeal",
+          "afterimage",
+          "thirdStar"
+        ],
+        "synergies": []
       }
     },
     {
@@ -975,6 +1078,76 @@
     },
     {
       "version": "starhop-v3",
+      "runId": "run_3p0j1f_zvnd8l",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T02:57:48.460Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "fan",
+        "character": "wheel",
+        "won": true,
+        "time": 116.23,
+        "score": 28470,
+        "coins": 312,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 18,
+        "overdriveCount": 8,
+        "upgrades": [
+          "afterimage",
+          "edge",
+          "tempo",
+          "gildedSwitch",
+          "edge",
+          "vigor",
+          "thirdStar"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
+      "runId": "run_yhbyh2_1dpdglk",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T03:10:22.220Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "spear",
+        "character": "spear",
+        "won": true,
+        "time": 107.2,
+        "score": 27342,
+        "coins": 264,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 18,
+        "overdriveCount": 8,
+        "upgrades": [
+          "edge",
+          "tempo",
+          "landingSeal",
+          "breeze",
+          "thirdStar",
+          "shield",
+          "stride"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
       "runId": "run_euh0ly_813b4",
       "playerId": "player_6e74169a7b46492b9115d8a2031decf5",
       "name": "俞宗祺大魔王",
@@ -1116,6 +1289,41 @@
     },
     {
       "version": "starhop-v3",
+      "runId": "run_1pjeu7k_phg1kc",
+      "playerId": "player_ad8f0a087c9245e1bea3bee488128850",
+      "name": "星际旅人",
+      "createdAt": "2026-12-11T03:08:01.640Z",
+      "result": {
+        "seed": 2574917009,
+        "modifier": "standard",
+        "weapon": "fist",
+        "character": "monk",
+        "won": true,
+        "time": 115.2,
+        "score": 28353,
+        "coins": 307,
+        "kills": 35,
+        "level": 8,
+        "deaths": 0,
+        "roomsCleared": 8,
+        "maxCombo": 10,
+        "overdriveCount": 5,
+        "upgrades": [
+          "shield",
+          "jadeParry",
+          "bell",
+          "tempo",
+          "edge",
+          "edge",
+          "breeze"
+        ],
+        "synergies": [
+          "blazing"
+        ]
+      }
+    },
+    {
+      "version": "starhop-v3",
       "runId": "run_rqephd_4r0k1p",
       "playerId": "player_e924c7d4bfa749a5a059530b0fe523de",
       "name": "何嘉源",
@@ -1187,6 +1395,13 @@
   ],
   "legacyRecords": [],
   "profiles": [
+    {
+      "version": "starhop-v3",
+      "type": "profile",
+      "playerId": "player_10203add47aa4936a53f714a7657f217",
+      "name": "我是糕手",
+      "updatedAt": "2026-12-11T02:25:43.353Z"
+    },
     {
       "version": "starhop-v3",
       "type": "profile",
