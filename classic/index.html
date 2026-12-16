@@ -28,13 +28,13 @@
   <script>
     (() => {
       // A second finger may release a control without generating a browser click.
-      const selector = '.hud-pause[data-action="pause"], .hud-weapon[data-weapon]';
+      const selector = '.hud-pause[data-action="pause"], .hud-weapon[data-weapon], #phase-screen [data-action="pause"]';
       let handled = null;
       document.addEventListener('pointerdown', () => { handled = null; }, true);
       document.addEventListener('pointerup', e => {
         if (e.pointerType !== 'touch' || e.isPrimary) return;
         const button = e.target.closest?.(selector);
-        if (!button || !button.closest('#game-shell[data-phase="playing"]')) return;
+        if (!button || !button.closest('#game-shell:is([data-phase="playing"],[data-phase="paused"])')) return;
         if (!button.contains(document.elementFromPoint(e.clientX, e.clientY))) return;
         handled = { button, id: e.pointerId, time: e.timeStamp };
         button.click();

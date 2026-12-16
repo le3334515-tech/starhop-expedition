@@ -223,10 +223,15 @@ async function gameplayTouch(page, context, rotated) {
   await send('touchStart', move, pauseTouch);
   await send('touchEnd', pauseTouch);
   await expect(shell).toHaveAttribute('data-phase', 'paused');
+  await expect(page.locator('#touch-controls .pressed')).toHaveCount(0);
+  const resumeSelector = '#phase-screen [data-action="pause"]';
+  await page.locator(resumeSelector).click({ trial: true });
+  const resume = await point(resumeSelector, 6);
+  await send('touchStart', move, resume);
+  await send('touchEnd', resume);
+  await expect(shell).toHaveAttribute('data-phase', 'playing');
   await send('touchEnd');
   await expect(page.locator('#touch-controls .pressed')).toHaveCount(0);
-  await page.locator('#phase-screen [data-action="pause"]').tap();
-  await expect(shell).toHaveAttribute('data-phase', 'playing');
   await expect(page.locator(touch('jump'))).toBeVisible();
   await page.locator('.hud-pause').tap();
   await expect(page.locator('#touch-controls')).toBeHidden();
