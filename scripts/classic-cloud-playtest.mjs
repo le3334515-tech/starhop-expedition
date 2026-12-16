@@ -305,6 +305,42 @@ async function checkWardenAttacks(page, mobile = false) {
   await screenshot(page, mobile ? 'warden-seal-touch-strike' : 'warden-seal-strike');
 }
 
+// Reproduce the pre-fix failure from the published v5.2.22 entry (blob 4c8ac45).
+// Keep the old markup in this fixture so the regression never needs a network request.
+const originalEntry = "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#101b23\" />\n    <meta name=\"description\" content=\"星跃远征：六位旅人各携三件兵器。体验八境单人远征、双人幽影竞速，或与好友组成四人队伍闯过十二境。\" />\n    <title>星跃远征 v5.2.22 · 玄阙同征</title>\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"./favicon.svg\" />\n    <script type=\"module\" crossorigin src=\"./assets/index-CQdg2Kv0.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/index-BIySs9Pt.css\">\n  </head>\n  <body>\n    <div id=\"app\"></div>\n  </body>\n</html>\n";
+async function checkBootRecovery(page) {
+  const entry = classic + '?v=5.2.22';
+  const block = route => route.request().resourceType() === 'script'
+    ? route.abort('failed') : route.continue();
+  await page.route('**/*', block);
+  await page.route(classic + '?v=5.2.22', route => route.fulfill({
+    status: 200, contentType: 'text/html; charset=utf-8', body: originalEntry
+  }), { times: 1 });
+  await page.goto(entry);
+  await expect(page.locator('#app')).toBeEmpty();
+  assert.equal((await page.locator('body').innerText()).trim(), '');
+  console.log('REPRO original HTML renders a blank page when the module is blocked');
+  await page.reload();
+  const warning = page.locator('#app [role="alert"]');
+  await expect(warning).toBeVisible();
+  await expect(warning.getByRole('link', {name:'下载离线版'})).toHaveAttribute('href',
+    'https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.22.zip');
+  await screenshot(page, 'boot-recovery');
+  await page.unroute('**/*', block);
+  await warning.getByRole('button', {name:'重新加载'}).click();
+  await expect(page.locator('#menu-screen [data-action="start"]')).toBeVisible({timeout:20000});
+  await expect(warning).toHaveCount(0);
+  assert.equal(page.url(), entry);
+}
+async function checkLocalEntry(page) {
+  await page.goto(pathToFileURL(process.cwd() + '/classic/index.html').href);
+  const warning = page.locator('#app [role="alert"]');
+  await expect(warning).toBeVisible();
+  await expect(warning.getByRole('link', {name:'打开在线版'})).toHaveAttribute('href',
+    'https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.22');
+  await screenshot(page, 'local-web-entry');
+}
+
 const desktop = await chromium.launch();
 const safari = await webkit.launch();
 const phone = (width, height) => ({ viewport: { width, height }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
@@ -385,6 +421,8 @@ await Promise.all([
     await screenshot(page, 'offline');
   }),
 ]);
+await scenario(desktop, 'boot-recovery', phone(844, 390), checkBootRecovery);
+await scenario(desktop, 'local-web-entry', { viewport: { width: 1024, height: 720 } }, checkLocalEntry);
 await desktop.close();
 await safari.close();
 assert(results.every(result => result.passed), `${results.filter(result => !result.passed).length} playtest scenarios failed`);

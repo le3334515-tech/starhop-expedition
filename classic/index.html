@@ -7,10 +7,23 @@
     <meta name="description" content="星跃远征：六位旅人各携三件兵器。体验八境单人远征、双人幽影竞速，或与好友组成四人队伍闯过十二境。" />
     <title>星跃远征 v5.2.22 · 玄阙同征</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <script type="module" crossorigin src="./assets/index-CQdg2Kv0.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BIySs9Pt.css">
   </head>
   <body>
     <div id="app"></div>
+    <template id="boot-recovery">
+      <main role="alert" style="margin:8vh auto;padding:24px 20px;max-width:32rem;line-height:1.7;background:#16252c;color:#f3eddb;font-family:system-ui,sans-serif">
+        <h1 style="font-size:1.25rem;color:#ffbc79">星跃远征 · 游戏未能加载</h1>
+        <p style="margin:12px 0">请检查网络后重试。如果是从电脑上直接打开了网页版，请改用在线版，或下载离线包并解压游玩。</p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap">
+          <button type="button" style="background:#ffbc79;color:#101b23;padding:6px 14px" onclick="location.reload()">重新加载</button>
+          <a style="color:#9bd9b8;padding:6px 0" href="https://le3334515-tech.github.io/starhop-expedition/classic/?v=5.2.22">打开在线版</a>
+          <a style="color:#9bd9b8;padding:6px 0" href="https://le3334515-tech.github.io/starhop-expedition/classic/offline-v5.2.22.zip" download>下载离线版</a>
+        </div>
+      </main>
+    </template>
+    <noscript>请启用 JavaScript 后重新加载《星跃远征》。</noscript>
+    <script type="module" crossorigin src="./assets/index-CQdg2Kv0.js"
+      onerror="document.getElementById('app').replaceChildren(document.getElementById('boot-recovery').content.cloneNode(true))"></script>
   </body>
 </html>
