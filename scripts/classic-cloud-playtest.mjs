@@ -195,6 +195,39 @@ async function gameplayTouch(page, context, rotated) {
   await expect(page.locator(touch('attack'))).toHaveClass(/pressed/);
   await send('touchCancel');
   await expect(page.locator('#touch-controls .pressed')).toHaveCount(0);
+  const targetWep = await page.locator('.hud-weapon:not(.equipped)').first().getAttribute('data-weapon');
+  const targetSel = `.hud-weapon[data-weapon="${targetWep}"]`;
+  const sw = await point(targetSel, 5);
+  await send('touchStart', move);
+  await send('touchStart', move, sw);
+  await send('touchEnd', sw);
+  await expect(page.locator(targetSel)).toHaveClass(/equipped/);
+  await expect(page.locator(touch('move'))).toHaveClass(/pressed/);
+  await send('touchEnd');
+  // A second touch should pause without releasing the movement finger first.
+  const pauseTouch = await point('.hud-pause', 4);
+  const shell = page.locator('#game-shell');
+  await send('touchStart', move);
+  await send('touchStart', move, pauseTouch);
+  const off = { ...pauseTouch, x: pauseTouch.x - 70, y: pauseTouch.y + (rotated ? -80 : 80) };
+  await send('touchMove', move, off);
+  await send('touchEnd', off);
+  await send('touchEnd');
+  await expect(shell).toHaveAttribute('data-phase', 'playing');
+  await send('touchStart', move);
+  await send('touchStart', move, pauseTouch);
+  await send('touchCancel');
+  await expect(shell).toHaveAttribute('data-phase', 'playing');
+  await send('touchStart', move);
+  await expect(page.locator(touch('move'))).toHaveClass(/pressed/);
+  await send('touchStart', move, pauseTouch);
+  await send('touchEnd', pauseTouch);
+  await expect(shell).toHaveAttribute('data-phase', 'paused');
+  await send('touchEnd');
+  await expect(page.locator('#touch-controls .pressed')).toHaveCount(0);
+  await page.locator('#phase-screen [data-action="pause"]').tap();
+  await expect(shell).toHaveAttribute('data-phase', 'playing');
+  await expect(page.locator(touch('jump'))).toBeVisible();
   await page.locator('.hud-pause').tap();
   await expect(page.locator('#touch-controls')).toBeHidden();
   await page.locator('#phase-screen [data-action="pause"]').tap();
@@ -421,6 +454,17 @@ await Promise.all([
     await screenshot(page, 'offline');
   }),
 ]);
+await scenario(desktop, 'offline-multitouch', phone(844, 390), async (page, context) => {
+  await page.route(/^https?:/, route => route.abort());
+  await start(page, { url: pathToFileURL('/tmp/starhop-classic/星跃远征.html').href, tap: true });
+  await gameplayTouch(page, context, false);
+  await screenshot(page, 'offline-multitouch');
+});
+await scenario(desktop, 'source-multitouch', phone(844, 390), async (page, context) => {
+  await start(page, { url: 'http://127.0.0.1:4174/', tap: true });
+  await gameplayTouch(page, context, false);
+  await screenshot(page, 'source-multitouch');
+});
 await scenario(desktop, 'boot-recovery', phone(844, 390), checkBootRecovery);
 await scenario(desktop, 'local-web-entry', { viewport: { width: 1024, height: 720 } }, checkLocalEntry);
 await desktop.close();
