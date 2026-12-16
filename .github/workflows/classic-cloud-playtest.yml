@@ -9,12 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
+          package-manager-cache: false
       - run: npm ci --no-audit --no-fund
       - run: npx playwright install --with-deps chromium webkit
       - name: Play the release on desktop and touch viewports
@@ -31,7 +32,7 @@ jobs:
           (cd /tmp/starhop-source && ./node_modules/.bin/vite --host 127.0.0.1 --port 4174 --strictPort) > /tmp/starhop-vite.log 2>&1 &
           curl --retry 12 --retry-connrefused -fsS http://127.0.0.1:4174/ > /dev/null
           node scripts/classic-cloud-playtest.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: classic-browser-evidence
